@@ -1,0 +1,8 @@
+window_animation_scale=0.5
+transition_animation_scale=0.5
+animator_duration_scale=0.5
+disable_window_blurs=1
+size=1200x1920
+density=182
+icons=80
+build=TB361FU_ROW_OPEN_USER_M1317.3_W_ZUI_17.5.10.502_ST_261208
