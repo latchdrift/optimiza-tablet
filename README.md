@@ -4,7 +4,7 @@ Script para Termux que hace más ágil una **Lenovo Idea Tab Plus (TB361FU)**, s
 
 *Termux script that speeds up a Lenovo Idea Tab Plus (TB361FU) with no root, no PC and no custom ROM. It saves your settings and restores them after an Android update.*
 
-**Por latchdrift.** La idea, la necesidad, el diseño y las pruebas en la tablet son mías, con IA como copiloto de programación.
+**Por latchdrift.** La idea, la necesidad, el diseño y las pruebas en la tablet son mías, con IA como copiloto de programación en algunas secciones.
 
 ## El problema
 
