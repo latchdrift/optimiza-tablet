@@ -1,8 +1,10 @@
 #!/usr/bin/env bash
 # optimiza-tablet.sh
+# Copyright (C) 2026 latchdrift
+# Licencia GPL-3.0-or-later. Sin garantia. https://www.gnu.org/licenses/
 BK="$HOME/.optimiza-tablet.bak"
 DIAG="$HOME/diagnostico-tablet.txt"
-VERSION=1.1.0
+VERSION=1.1.1
 URL="https://raw.githubusercontent.com/latchdrift/optimiza-tablet/main/optimiza-tablet.sh"
 BIN="${PREFIX:-/data/data/com.termux/files/usr}/bin"
 WAIT=60

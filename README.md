@@ -27,6 +27,7 @@ Son dos capturas en reposo de una sola tablet, no un benchmark. La GPU dibuja 44
 | `optimiza-tablet.sh` | El script |
 | `optimiza-perfil.txt` | Mi configuración guardada |
 | `HISTORIA.md` | Qué se probó, qué falló y por qué quedó así |
+| `LICENSE` | Licencia GPL-3.0 |
 
 ## Instalación
 
@@ -100,3 +101,7 @@ Al abrir Termux aparece `Android se actualizo. Escribe: optimiza`. Escríbelo y 
 - Al 80 %, el escritorio del modo PC se dibuja con 56 % más píxeles. Al 60 %, con 178 % más.
 - Los umbrales del consejo de rendimiento son criterio propio, no valores de Lenovo ni de Android.
 - Úsalo bajo tu responsabilidad.
+
+## Licencia
+
+[GPL-3.0](LICENSE) o posterior. Puedes usarlo, modificarlo y compartirlo; si distribuyes una versión modificada, debe seguir siendo libre y con su código. Se ofrece sin garantía.
